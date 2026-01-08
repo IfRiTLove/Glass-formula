@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <title>Каталог - Формула Скла</title>
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+
+</head>
+
+<body>
+  <header>
+    <div class="wrapper">
+      <a href="index.html"> <img src="assets/images/main-logo.svg" alt="Формула Скла" class="logo"></a>
+      <div class="nav-right">
+        <div class="nav-top">
+          <div class="search">
+            <input type="text" placeholder="Пошук по сайту..." class="search-input">
+            <button type="submit" class="search-button">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-search">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+          </div>
+          <a href="" class="cart">
+            <img src="assets/images/telegram.png" alt="telegram" class="cart-icon">
+          </a>
+          <a href="" class="cart">
+            <img src="assets/images/whatsapp.png" alt="telegram" class="cart-icon">
+          </a>
+          <a href="" class="cart">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-mail ">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </a>
+          <a href="tel:+380938441600" class="btn-telephone">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="#6b7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-phone-call ">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+              <path d="M14.05 2a9 9 0 0 1 8 7.94"></path>
+              <path d="M14.05 6A5 5 0 0 1 18 10"></path>
+            </svg>
+            <span class="">+38 (093) 844 1600</span>
+          </a>
+          <a href="#" class="btn" id="callOrderBtn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-phone-incoming w-[16px]">
+              <polyline points="16 2 16 8 22 8"></polyline>
+              <line x1="22" x2="16" y1="2" y2="8"></line>
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            <span>Замовити дзвінок</span>
+          </a>
+        </div>
+        <div class="nav-bottom">
+          <a href="" class="map"> <img src="assets/images/map-pin-line.png" alt="map"> м. Львів</a>
+          <nav class="nav">
+            <ul class="nav-list">
+              <li><a href="#">Каталог</a></li>
+              <li><a href="#">Продукція</a></li>
+              <li><a href="price-list.html">Прайс-лист</a></li>
+              <li><a href="#">Контакти</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-header">
+      <a href="index.html">
+        <img src="assets/images/main-logo-mobile.svg" alt="Формула Скла" class="logo-mobile">
+      </a>
+
+      <div class="mobile-nav">
+        <button class="search-btn"><img src="assets/images/search.svg" alt="search"></button>
+        <button class="menu-btn"><img src="assets/images/menu-mobile.svg" alt="menu"></button>
+      </div>
+
+
+  </header>
+  <div class="menu-mob">
+    <div class="search-menu">
+      <button class="close-btn"><img src="assets/images/close.svg" alt="close"></button>
+      <h2>Пошук по сайту</h2>
+      <div class="search">
+        <input type="text" placeholder="Пошук по сайту..." class="search-input">
+        <button type="submit" class="search-button">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-search absolute right-3 top-1/2 h-[24px] w-[24px] -translate-y-1/2 text-gray-500 peer-focus:text-gray-900 cursor-pointer hover:text-primary">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="side-menu" id="sideMenu">
+      <button class="close-btn"><img src="assets/images/close.svg" alt="close"></button>
+      <a href="/" class="link-logo"><img src="assets/images/main-logo.svg" alt="logo" class="logo"> Формула
+        Скла</a>
+      <span>Виготовлення та монтаж виробів зі скла та дзеркал у Львів</span>
+      <nav>
+        <ul>
+          <li><a href="#">Каталог</a></li>
+          <li><a href="#">Продукція</a></li>
+          <li><a href="price-list.html">Прайс-лист</a></li>
+          <li><a href="#">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="overlay"></div>
+  </div>
+
+  </div>
+  <section class="catalog">
+    <div class="container">
+      <div class="pagination">
+        <a href="index.html" class="home"><img src="assets/images/home-4-line.svg" alt="home"></a>
+        <span><img src="assets/images/arrow-right-s-line.svg" alt=""></span>
+        <p>Каталог</p>
+      </div>
+      <h1>Каталог продукції</h1>
+      <p class="catalog-description">Ознайомтеся з повним асортиментом нашої продукції. Ми пропонуємо широкий вибір виробів зі скла та дзеркал для вашого дому та бізнесу.</p>
+
+      <div class="catalog-grid">
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Душеві перегородки</h3>
+            <p>Надійні та стильні скляні перегородки для ванних кімнат різних форм та розмірів.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Шторки для ванної</h3>
+            <p>Функціональні та естетичні шторки для душу з різними типами відкривання.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Огородження сходів</h3>
+            <p>Безпечні та сучасні скляні огородження для внутрішніх та зовнішніх сходів.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Скляні стільниці та фартуки для кухні</h3>
+            <p>Практичні та красиві скляні поверхні для кухонних приміщень.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Дзеркальне та скляне панно</h3>
+            <p>Декоративні панно для створення унікального інтер'єру.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Дзеркала з підсвіткою</h3>
+            <p>Функціональні дзеркала з LED підсвіткою для ванних кімнат та інтер'єру.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Дзеркала на замовлення</h3>
+            <p>Індивідуальні дзеркала будь-якої форми, розміру та дизайну.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Старені дзеркала</h3>
+            <p>Антикварні дзеркала з ефектом старіння для класичного інтер'єру.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Скляні двері</h3>
+            <p>Прозорі та матові двері для різних приміщень та призначень.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Скляні перегородки</h3>
+            <p>Сучасні перегородки для зонування простору в офісах та будинках.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Скляні полиці</h3>
+            <p>Елегантні полиці для зберігання речей та декору інтер'єру.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="catalog-item" data-bg="assets/images/peregorodka-pryamaya-a-ps-glavn-1-1024x1024.webp">
+          <div class="catalog-content">
+            <h3>Скляні лофт перегородки</h3>
+            <p>Індустріальні перегородки в стилі лофт для сучасних інтер'єрів.</p>
+            <a href="#" class="catalog-link">Переглянути <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Попап замовлення дзвінка -->
+  <div class="popup-overlay" id="popupOverlay">
+    <div class="popup">
+      <button class="popup-close" id="popupClose">&times;</button>
+      <h3>Замовити дзвінок</h3>
+      <form class="popup-form">
+        <div class="form-group">
+          <input type="text" id="popupName" placeholder="Ваше ім'я" required>
+        </div>
+        <div class="form-group">
+          <input type="tel" id="popupPhone" placeholder="Ваш телефон" required>
+        </div>
+        <button type="submit" class="popup-submit">Замовити дзвінок</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="left">
+        <a href="index.html"><img src="assets/images/main-logo-white.svg" alt="logo" class="logo"> Формула Скла</a>
+        <p>Виготовлення та встановлення виробів зі скла та дзеркал: душеві перегородки, скляні фартуки та стільниці,
+          скляні
+          двері та багато іншого!</p>
+      </div>
+      <div class="center">
+        <a href="#" class="head-link">Продукція</a>
+        <a href="#" class="link">Душеві перегородки</a>
+        <a href="#" class="link">Шторки для ванної</a>
+        <a href="#" class="link">Огородження сходів</a>
+        <a href="#" class="link">Скляні стільниці та фартуки для кухні</a>
+        <a href="#" class="link">Дзеркальне та скляне панно</a>
+        <a href="#" class="link">Дзеркала з підсвіткою</a>
+        <a href="#" class="link">Дзеркала на замовлення</a>
+        <a href="#" class="link">Старені дзеркала</a>
+        <a href="#" class="link">Скляні двері</a>
+        <a href="#" class="link">Скляні перегородки</a>
+        <a href="#" class="link">Скляні полиці</a>
+        <a href="#" class="link">Скляні лофт перегородки</a>
+
+      </div>
+      <div class="right">
+        <a href="catalog.html" class="head-link">Каталог</a>
+        <a href="price-list.html" class="head-link">Прайс-лист</a>
+        <a href="contacts.html" class="head-link">Контакти</a>
+        <a href="#" class="head-link">Відмова від оферти</a>
+      </div>
+    </div>
+    <div class="container bottom-footer">
+      <p>© 2024 Формула Скла</p>
+    </div>
+  </footer>
+
+  <!-- мобильное меню -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchBtn = document.querySelector('.search-btn');
+      const menuBtn = document.querySelector('.menu-btn');
+      const searchMenu = document.querySelector('.search-menu');
+      const sideMenu = document.querySelector('.side-menu');
+      const closeBtns = document.querySelectorAll('.close-btn');
+      const overlay = document.querySelector('.overlay');
+
+      let touchStartX = 0;
+      let touchEndX = 0;
+
+      function openMenu(menu) {
+        if (menu && overlay) {
+          menu.classList.add('active');
+          overlay.classList.add('active');
+        }
+      }
+
+      function closeMenu(menu) {
+        if (menu && overlay) {
+          menu.classList.remove('active');
+          overlay.classList.remove('active');
+        }
+      }
+
+      searchBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openMenu(searchMenu);
+      });
+
+      menuBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openMenu(sideMenu);
+      });
+
+      closeBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          if (searchMenu.classList.contains('active')) closeMenu(searchMenu);
+          if (sideMenu.classList.contains('active')) closeMenu(sideMenu);
+        });
+      });
+
+      overlay?.addEventListener('click', () => {
+        closeMenu(searchMenu);
+        closeMenu(sideMenu);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeMenu(searchMenu);
+          closeMenu(sideMenu);
+        }
+      });
+
+      document.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      });
+
+      document.addEventListener('touchend', (e) => {
+        touchEndX = e.changedTouches[0].screenX;
+        const swipeDistance = touchStartX - touchEndX;
+
+        if (swipeDistance > 50) {
+          if (!searchMenu?.classList.contains('active') && !sideMenu?.classList.contains('active')) {
+            openMenu(sideMenu);
+          }
+        }
+
+        if (swipeDistance < -50) {
+          closeMenu(searchMenu);
+          closeMenu(sideMenu);
+        }
+      });
+    });
+  </script>
+
+  <!-- прозрачный хедер при скролле -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const header = document.querySelector('header');
+
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 0) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      });
+    });
+  </script>
+
+<!-- Попап замовлення дзвінка -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const callOrderBtn = document.getElementById('callOrderBtn');
+    const popupOverlay = document.getElementById('popupOverlay');
+    const popupClose = document.getElementById('popupClose');
+    const popupForm = document.querySelector('.popup-form');
+
+    // Відкриття попапу
+    callOrderBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      popupOverlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+
+    // Закриття попапу
+    popupClose.addEventListener('click', () => {
+      popupOverlay.classList.remove('active');
+      document.body.style.overflow = '';
+    });
+
+    // Закриття при кліку на оверлей
+    popupOverlay.addEventListener('click', (e) => {
+      if (e.target === popupOverlay) {
+        popupOverlay.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+
+    // Закриття при натисканні Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && popupOverlay.classList.contains('active')) {
+        popupOverlay.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+
+    // Обробка форми
+    popupForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const name = document.getElementById('popupName').value;
+      const phone = document.getElementById('popupPhone').value;
+
+      // Тут можна додати логіку відправки даних на сервер
+      alert(`Дякуємо, ${name}! Ми зателефонуємо вам на номер ${phone} найближчим часом.`);
+
+      // Закриття попапу після відправки
+      popupOverlay.classList.remove('active');
+      document.body.style.overflow = '';
+      popupForm.reset();
+    });
+  });
+
+  // Встановлення фонових зображень для карток каталогу
+  document.addEventListener('DOMContentLoaded', () => {
+    const catalogItems = document.querySelectorAll('.catalog-item');
+
+    catalogItems.forEach(item => {
+      const bgImage = item.getAttribute('data-bg');
+      if (bgImage) {
+        // Встановлюємо background-image безпосередньо на елемент
+        item.style.backgroundImage = `url(${bgImage})`;
+        item.style.backgroundSize = 'cover';
+        item.style.backgroundPosition = 'center';
+        item.style.backgroundRepeat = 'no-repeat';
+      }
+    });
+  });
+</script>
+</body>
+
+</html>
